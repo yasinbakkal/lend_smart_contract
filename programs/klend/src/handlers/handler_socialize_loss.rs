@@ -93,3 +93,4 @@ pub struct SocializeLossV2<'info> {
     pub lending_market_authority: AccountInfo<'info>,
     pub farms_program: Program<'info, farms::program::Farms>,
 }
+// chore: touch 1754745962
