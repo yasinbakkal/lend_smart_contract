@@ -53,3 +53,4 @@ pub struct InitGlobalConfig<'info> {
     pub system_program: Program<'info, System>,
     pub rent: Sysvar<'info, Rent>,
 }
+// chore: touch 1754745962
