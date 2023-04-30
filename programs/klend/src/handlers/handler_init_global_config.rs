@@ -54,3 +54,4 @@ pub struct InitGlobalConfig<'info> {
     pub rent: Sysvar<'info, Rent>,
 }
 // chore: touch 1754745962
+// chore: touch 1754745964
