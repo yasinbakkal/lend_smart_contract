@@ -55,3 +55,4 @@ pub struct InitGlobalConfig<'info> {
 }
 // chore: touch 1754745962
 // chore: touch 1754745964
+// chore: touch 1754745965
