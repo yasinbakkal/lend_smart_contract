@@ -24,3 +24,4 @@ pub fn is_default_array<T: Default + PartialEq>(array: &[T]) -> bool {
     let default_value = T::default();
     array.iter().all(|element| *element == default_value)
 }
+// chore: touch 1754745972
