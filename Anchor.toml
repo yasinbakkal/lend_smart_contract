@@ -13,3 +13,4 @@ wallet = "/wallet.json"
 
 [scripts]
 test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+# chore: touch 1754746082
