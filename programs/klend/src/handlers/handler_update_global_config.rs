@@ -37,3 +37,4 @@ pub struct UpdateGlobalConfig<'info> {
     pub global_config: AccountLoader<'info, GlobalConfig>,
 }
 // chore: touch 1754746114
+// chore: touch 1754746119
