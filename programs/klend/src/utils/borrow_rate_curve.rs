@@ -287,3 +287,4 @@ impl BorrowRateCurve {
         segment.get_borrow_rate(utilization_rate)
     }
 }
+// chore: touch 1754746165
